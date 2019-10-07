@@ -6,7 +6,7 @@ Week 2 of Project:
 
 1. what did you do last week? <br>
 
-<p> Last week I mainly worked on getting the movement correct, then messed around with mechanics until I found one that made sense and the game and felt fun to me. After that I worked on creating different panels for menu/pause and figuring out how I want them activated. I also worked on making the level guide (read: block) the player from the end goal, so they have to interact with the monsters, in theory they're unavoidable. I'm currently working on adding a health bar that correlates to how many Spacebar presses are left, so it's. bait easier for the player to gauge difficulty. </p>
+<p> Last week I mainly worked on getting the movement correct, then messed around with mechanics until I found one that made sense and the game and felt fun to me. After that I worked on creating different panels for menu/pause and figuring out how I want them activated. I also worked on making the level guide (read: block) the player from the end goal, so they have to interact with the monsters, in theory they're unavoidable. I'm currently working on adding a health bar that correlates to how many Spacebar presses are left, so it's a bit easier for the player to gauge difficulty. </p>
 
 2. what are you going to do next? <br>
 
