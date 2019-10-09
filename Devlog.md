@@ -6,18 +6,18 @@ Week 2 of Project:
 
 1. what did you do last week? <br>
 
-<p> Last week I mainly worked on getting the movement correct, then messed around with mechanics until I found one that made sense and the game and felt fun to me. After that I worked on creating different panels for menu/pause and figuring out how I want them activated. I also worked on making the level guide (read: block) the player from the end goal, so they have to interact with the monsters, in theory they're unavoidable. I'm currently working on adding a health bar that correlates to how many Spacebar presses are left, so it's a bit easier for the player to gauge difficulty. </p>
+<p> Last week I mainly worked on getting the movement correct, then messed around with mechanics until I found one that made sense and the game and felt fun to me. After that I worked on creating different panels for menu/pause and figuring out how I want them activated. I also worked on making the level guide (read: block) the player from the end goal, so they have to interact with the monsters, in theory they're unavoidable. I added a timer to the interactions with the "monsters" to make it seem a bit more like a hectic feeling during each encounter. I'm currently working on adding a health bar that correlates to how many Spacebar presses are left, so it's a bit easier for the player to gauge difficulty. </p>
 
 2. what are you going to do next? <br>
 
-<p> I'm planning on fixing up the art and tuning the details next week. I want to add a timer into the triggers so there's an element of urgency when the player runs into the monsters going up the driveway, especially as they become harder to take down. </p>
+<p> I'm planning on fixing up the art and tuning the details next week. I want to add a timer into the triggers so there's an element of urgency when the player runs into the monsters going up the driveway, especially as they become harder to take down. I need to fix a weird bug with the Candy Bar, where the trigger isn't working for some reason too, and I want to make the player unable to move when they hit a trigger, so they can't just bypass the monsters. </p>
 
 3. what do you need help with? are you going to code help desk or 3D art help desk?<br>
  
-<p> I'm going to probably need help modeling things more than coding right now, because that's the most time consuming and I'm way more unfamiliar with it, but I haven't gone to the help desk for it yet because I haven't been focusing on it.</p> 
+<p> I need help figuring out this bug, so I'm asking my peers that are in higher levels of dev than me and going to Code Help Desk. I made my little pumpkin mesh which was easy, but I'm going to probably need help modeling things more than coding right now. That's the most time consuming and I'm way more unfamiliar with it, but I haven't gone to the help desk for it yet because I haven't been focusing on it.</p> 
 
 4. how do you feel about your progress so far?<br>
-<p> I think I'm progressing okay, I need to make sure I stay with my general plan or else it won't be finished in time, OR I'll be crunching like crazy which I'm not the biggest fan of doing.</p> 
+<p> I think I'm progressing okay, I need to make sure I stay with my general plan or else it won't be finished in time, OR I'll be crunching like crazy which I'm not the biggest fan of doing.I have my main mechanics finished, now it's just tuning and art passing more than anything, which I feel like puts me on the right track.</p> 
 
 ***
 <I>copied from old devlog for consistency</I> <br>
