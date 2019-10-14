@@ -1,4 +1,18 @@
-This is where my Devlog is going to be for this project, instead of on my Wiki Page for now.
+This is the page for my Devlog, woo.
+
+***
+
+Week 3 of Project: 
+
+
+1. what did you do last week?
+<p> Last week I tried to figure out how to make the player freeze when entering a trigger, but now there's an issue where when the player enters the first trigger they can't move after the enemy object is destroyed. I was going to do a health bar, but took it out to change it to make the enemies shrink while the player presses SPACE to show the effect. I didn't get a lot done this week, because I ended up going home and not working as much as I probably should have. 
+
+2. what are you going to do next?
+<p> Next, I'm going to work on the models for each of the enemies and then the house & fence in the background. I'm also going to figure out how to get the camera to face the gameObject whenever the player enters a trigger so they don't get too disoriented. I need to get some background sounds in so it's not so blank. I also really want to figure out where I need to clamp the rotation so the player can't look down to the ground no matter how low they move their mouse, because it's driving me crazy. 
+
+3. do you need any help with anything? did you go to code help desk or 3D help desk?
+<p> I need help figuring out why the player is freezing, I have a feeling it's something super simple that I'm just looking over more than anything else. I'll need to ask about how to the LookAt, because I've never used it before, so I'm planning on going to the code help desk this next week. I couldn't go last week because I left town for the weekend, and couldn't get to it on Thursday. 
 
 ***
 
